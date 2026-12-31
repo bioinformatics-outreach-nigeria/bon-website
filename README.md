@@ -1,4 +1,4 @@
-# Bioinformatics Outreach Nigeria (BON) — Website V1
+# Bioinformatics Outreach Nigeria (BON) — Website 
 
 A lightweight, responsive, single-page website redesign for Bioinformatics Outreach Nigeria.
 
